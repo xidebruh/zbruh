@@ -9,6 +9,7 @@ std::vectorstd::string splitIntoSentences(const std::string& text) {
 
     for (size_t i = 0; i < text.length(); ++i) {
         current += text[i];
+        
 if (text[i] == '.' || text[i] == '!' || text[i] == '?') {
             if (i + 1 >= text.length() || std::isspace(text[i + 1])) {
                 size_t start = current.find_first_not_of(" \n\n\r");
